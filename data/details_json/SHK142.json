@@ -14,7 +14,7 @@
   },
   "details": {
     "calendarYearReturns": {
-      "asOfDate": "2026-11-30",
+      "asOfDate": "2026-12-01",
       "periods": [
         {
           "period": "2025",
@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-11-30",
-      "price": "21.338",
+      "asOfDate": "2026-12-01",
+      "price": "21.416",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "0.26000000000000156",
-      "changePercent": "1.233513616092616",
+      "changePrice": "0.0779999999999994",
+      "changePercent": "0.3655450370231484",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-11-30",
+      "asOfDateInt": "2026-12-01",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -206,35 +206,35 @@
     ],
     "fundSize": [],
     "cumulativeReturns": {
-      "asOfDate": "2026-11-30",
+      "asOfDate": "2026-12-01",
       "periods": [
         {
           "period": "m6",
-          "value": -7.14130292876104
+          "value": -6.93146755899352
         },
         {
           "period": "y1",
-          "value": 4.58778551122441
+          "value": 5.05764042187882
         },
         {
           "period": "y3",
-          "value": 43.3234819989253
+          "value": 43.8860521365224
         },
         {
           "period": "y5",
-          "value": 18.0721558211598
+          "value": 17.88407552155
         },
         {
           "period": "ytd",
-          "value": 3.38178294573643
+          "value": 3.75968992248061
         },
         {
           "period": "si",
-          "value": 113.38
+          "value": 114.16
         },
         {
           "period": "y10",
-          "value": 88.9489064021961
+          "value": 89.4550601556971
         }
       ]
     }
