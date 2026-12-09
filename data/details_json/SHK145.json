@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "13.387",
+      "asOfDate": "2026-12-08",
+      "price": "13.559",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "0.08800000000000097",
-      "changePercent": "0.6617038875103464",
+      "changePrice": "0.17199999999999882",
+      "changePercent": "1.2848285650257625",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,101 +110,101 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "滙豐控股",
-            "weight": "8.73"
+            "weight": "8.0"
           },
           {
             "name": "騰訊控股",
-            "weight": "7.76"
+            "weight": "7.9399999999999995"
           },
           {
             "name": "友邦保險",
-            "weight": "7.57"
-          },
-          {
-            "name": "香港交易所",
-            "weight": "6.329999999999999"
+            "weight": "7.88"
           },
           {
             "name": "阿里巴巴集團",
-            "weight": "6.17"
+            "weight": "7.85"
+          },
+          {
+            "name": "香港交易所",
+            "weight": "6.419999999999999"
           },
           {
             "name": "中國平安保險",
-            "weight": "4.8"
+            "weight": "4.72"
           },
           {
-            "name": "安踏體育",
-            "weight": "3.65"
+            "name": "藥明生物",
+            "weight": "3.93"
           },
           {
             "name": "網易股份有限公司",
-            "weight": "3.64"
+            "weight": "3.63"
           },
           {
-            "name": "中國移動",
-            "weight": "3.39"
+            "name": "安踏體育",
+            "weight": "3.36"
           },
           {
             "name": "美團",
-            "weight": "3.2199999999999998"
+            "weight": "3.32"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "金融",
-            "weight": "33.6"
+            "weight": "34.3"
           },
           {
             "name": "非必需消費",
-            "weight": "18.3"
+            "weight": "19.5"
           },
           {
             "name": "電訊",
-            "weight": "17.9"
+            "weight": "17.3"
           },
           {
             "name": "資訊科技",
-            "weight": "5.2"
+            "weight": "6.6000000000000005"
           },
           {
             "name": "醫療保健",
-            "weight": "5.0"
-          },
-          {
-            "name": "現金及其他",
-            "weight": "4.6"
+            "weight": "6.4"
           },
           {
             "name": "工業",
-            "weight": "4.4"
-          },
-          {
-            "name": "房地產",
             "weight": "4.2"
           },
           {
+            "name": "房地產",
+            "weight": "4.0"
+          },
+          {
             "name": "公用事業",
-            "weight": "2.3"
+            "weight": "2.6"
           },
           {
             "name": "物料",
-            "weight": "2.3"
+            "weight": "2.2"
           },
           {
             "name": "必需消費",
-            "weight": "2.2"
+            "weight": "2.1"
+          },
+          {
+            "name": "現金及其他",
+            "weight": "0.9000000000000001"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF恒指ESG基金 <%(SHK145)%>",
     "displayFrontEnd": false,
     "productsId": [

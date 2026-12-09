@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "21.994",
+      "asOfDate": "2026-12-08",
+      "price": "22.115",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.09799999999999898",
-      "changePercent": "-0.44359949302914625",
+      "changePrice": "0.12099999999999866",
+      "changePercent": "0.5501500409202449",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,89 +110,89 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
+            "name": "Invesco QQQ Trust",
+            "weight": "5.52"
+          },
+          {
+            "name": "iShares MSCI South Korea ETF",
+            "weight": "3.26"
+          },
+          {
+            "name": "iShares MSCI Taiwan ETF",
+            "weight": "2.68"
+          },
+          {
             "name": "滙豐控股",
-            "weight": "2.9899999999999998"
-          },
-          {
-            "name": "Lyxor Core MSCI World (DR) UCITS ETF",
-            "weight": "2.98"
-          },
-          {
-            "name": "騰訊控股",
-            "weight": "2.55"
+            "weight": "2.51"
           },
           {
             "name": "阿里巴巴集團",
-            "weight": "2.19"
+            "weight": "2.38"
           },
           {
-            "name": "iShares U.S. Technology ETF",
-            "weight": "2.07"
+            "name": "騰訊控股",
+            "weight": "2.31"
           },
           {
-            "name": "台灣積體電路製造股份",
+            "name": "Lyxor Core MSCI World (DR) UCITS ETF",
             "weight": "1.81"
           },
           {
-            "name": "SK Hynix Inc.",
+            "name": "台灣積體電路製造股份",
+            "weight": "1.78"
+          },
+          {
+            "name": "iShares U.S. Industrials ETF",
             "weight": "1.72"
           },
           {
             "name": "Samsung Electronics Co. Ltd.",
-            "weight": "1.72"
-          },
-          {
-            "name": "iShares MSCI India ETF",
-            "weight": "1.72"
-          },
-          {
-            "name": "中國建設銀行",
-            "weight": "1.48"
+            "weight": "1.68"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "香港股票",
-            "weight": "26.0"
-          },
-          {
             "name": "其他亞太股票",
-            "weight": "25.5"
+            "weight": "28.300000000000004"
           },
           {
             "name": "北美洲股票",
-            "weight": "22.4"
+            "weight": "24.1"
+          },
+          {
+            "name": "香港股票",
+            "weight": "22.2"
           },
           {
             "name": "歐洲股票",
-            "weight": "11.4"
+            "weight": "10.7"
           },
           {
             "name": "日本股票",
-            "weight": "7.400000000000001"
-          },
-          {
-            "name": "現金",
-            "weight": "5.0"
+            "weight": "8.0"
           },
           {
             "name": "國際債券",
-            "weight": "1.7000000000000002"
+            "weight": "3.3000000000000003"
+          },
+          {
+            "name": "現金",
+            "weight": "3.3000000000000003"
           },
           {
             "name": "港元債券",
-            "weight": "0.6"
+            "weight": "0.0"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF 2040退休基金 <%(SHK143)%>",
     "displayFrontEnd": false,
     "productsId": [

@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "19.005",
+      "asOfDate": "2026-12-08",
+      "price": "18.983",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.009000000000000341",
-      "changePercent": "-0.047333543704640484",
+      "changePrice": "-0.021999999999998465",
+      "changePercent": "-0.11575901078662702",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -102,109 +102,109 @@
     "paymentDate": "",
     "relatedProduct": [],
     "currency": "港元",
-    "riskRating": "6",
-    "riskRatingDescription": "6",
+    "riskRating": "5",
+    "riskRatingDescription": "5",
     "underlyingFundName": "",
     "underlyingFundLink": "",
     "classLaunchDate": "2000-12-01",
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "Amundi MSCI EMU UCITS ETF",
-            "weight": "10.01"
-          },
-          {
-            "name": "Amundi Core DAX UCITS ETF Dist",
-            "weight": "4.707999999999999"
-          },
-          {
-            "name": "ASML Holding",
-            "weight": "3.576"
-          },
-          {
-            "name": "AstraZeneca PLC",
-            "weight": "2.857"
+            "weight": "18.4526818284394"
           },
           {
             "name": "iShares Core FTSE 100 UCITS ETF",
-            "weight": "2.8289999999999997"
+            "weight": "9.22564694596355"
           },
           {
-            "name": "滙豐控股",
-            "weight": "2.178"
+            "name": "ASML Holding",
+            "weight": "2.48664856672503"
           },
           {
-            "name": "Adidas AG",
-            "weight": "2.094"
+            "name": "AstraZeneca PLC",
+            "weight": "1.82464167640693"
           },
           {
-            "name": "Schneider Electric SE",
-            "weight": "1.77"
+            "name": "Erste Group Bank AG",
+            "weight": "1.57318649739174"
           },
           {
-            "name": "L'Oreal S.A.",
-            "weight": "1.413"
+            "name": "Publicis Groupe SA",
+            "weight": "1.54909768275837"
           },
           {
-            "name": "Siemens AG",
-            "weight": "1.35"
+            "name": "AXA SA",
+            "weight": "1.41875005308989"
+          },
+          {
+            "name": "Shell Plc",
+            "weight": "1.36051817408873"
+          },
+          {
+            "name": "Allianz SE",
+            "weight": "1.30910685210651"
+          },
+          {
+            "name": "Marks and Spencer Group plc",
+            "weight": "1.29270847961619"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "德國",
-            "weight": "25.2"
+            "name": "英國",
+            "weight": "30.4"
           },
           {
-            "name": "英國",
-            "weight": "23.2"
+            "name": "德國",
+            "weight": "26.6"
           },
           {
             "name": "法國",
-            "weight": "18.5"
+            "weight": "14.6"
           },
           {
             "name": "其他",
-            "weight": "8.199999999999996"
+            "weight": "10.7"
           },
           {
             "name": "荷蘭",
-            "weight": "6.5"
+            "weight": "4.9"
           },
           {
             "name": "瑞士",
-            "weight": "5.3"
-          },
-          {
-            "name": "瑞典",
-            "weight": "3.5000000000000004"
+            "weight": "4.7"
           },
           {
             "name": "丹麥",
-            "weight": "3.1"
-          },
-          {
-            "name": "意大利",
-            "weight": "3.0"
-          },
-          {
-            "name": "現金",
             "weight": "2.6"
           },
           {
+            "name": "意大利",
+            "weight": "2.4"
+          },
+          {
+            "name": "現金",
+            "weight": "2.0"
+          },
+          {
+            "name": "瑞典",
+            "weight": "1.1"
+          },
+          {
             "name": "愛爾蘭",
-            "weight": "0.9000000000000001"
+            "weight": "0.0"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF歐洲股票基金 <%(SHK129)%>",
     "displayFrontEnd": false,
     "productsId": [

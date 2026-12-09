@@ -110,105 +110,105 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "Amazon.com, Inc.",
-            "weight": "6.29"
-          },
-          {
-            "name": "Broadcom Inc.",
-            "weight": "5.67"
+            "name": "Invesco QQQ Trust",
+            "weight": "8.7"
           },
           {
             "name": "Microsoft Corp.",
-            "weight": "5.21"
+            "weight": "6.3"
           },
           {
-            "name": "Alphabet Inc. A",
-            "weight": "4.2"
+            "name": "Broadcom Inc.",
+            "weight": "5.38"
           },
           {
-            "name": "Nvidia Corporation",
-            "weight": "4.14"
-          },
-          {
-            "name": "Apple Inc.",
-            "weight": "3.52"
+            "name": "Amazon.com, Inc.",
+            "weight": "5.17"
           },
           {
             "name": "Meta Platforms Inc.",
-            "weight": "3.49"
+            "weight": "4.21"
           },
           {
-            "name": "Alphabet Inc. C",
-            "weight": "3.06"
+            "name": "Nvidia Corporation",
+            "weight": "3.92"
+          },
+          {
+            "name": "Alphabet Inc. A",
+            "weight": "3.82"
           },
           {
             "name": "Advanced Micro Devices",
-            "weight": "2.86"
+            "weight": "3.17"
           },
           {
-            "name": "台灣積體電路製造股份",
-            "weight": "2.34"
+            "name": "Apple Inc.",
+            "weight": "3.1"
+          },
+          {
+            "name": "Alphabet Inc. C",
+            "weight": "2.12"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "科技",
-            "weight": "47.0"
+            "weight": "44.8"
           },
           {
             "name": "生活消費品",
-            "weight": "15.2"
+            "weight": "12.8"
           },
           {
             "name": "工業",
-            "weight": "11.2"
+            "weight": "8.5"
           },
           {
             "name": "醫療保健",
-            "weight": "8.4"
-          },
-          {
-            "name": "金融",
             "weight": "8.2"
           },
           {
-            "name": "能源",
-            "weight": "2.5"
+            "name": "金融",
+            "weight": "7.000000000000001"
           },
           {
             "name": "生活必需品",
-            "weight": "2.1"
+            "weight": "2.3"
           },
           {
-            "name": "現金",
-            "weight": "1.9"
+            "name": "能源",
+            "weight": "2.3"
           },
           {
             "name": "公用事業",
-            "weight": "1.1"
+            "weight": "0.8"
           },
           {
-            "name": "地產",
-            "weight": "1.0"
+            "name": "現金",
+            "weight": "0.7"
           },
           {
             "name": "原材料",
-            "weight": "0.7"
+            "weight": "0.6"
+          },
+          {
+            "name": "地產",
+            "weight": "0.6"
           },
           {
             "name": "電訊",
-            "weight": "0.7"
+            "weight": "0.6"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF北美股票基金 <%(SHK130)%>",
     "displayFrontEnd": false,
     "productsId": [

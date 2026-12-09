@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "28.539",
+      "asOfDate": "2026-12-08",
+      "price": "28.659",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.12199999999999989",
-      "changePercent": "-0.4256655385366871",
+      "changePrice": "0.11999999999999744",
+      "changePercent": "0.42047724166928563",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,80 +110,80 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
+            "name": "Invesco QQQ Trust",
+            "weight": "4.85"
+          },
+          {
+            "name": "iShares MSCI South Korea ETF",
+            "weight": "4.27"
+          },
+          {
+            "name": "iShares MSCI Taiwan ETF",
+            "weight": "3.9"
+          },
+          {
             "name": "Lyxor Core MSCI World (DR) UCITS ETF",
-            "weight": "4.14"
-          },
-          {
-            "name": "iShares Treasury Bond ETF",
-            "weight": "2.31"
-          },
-          {
-            "name": "iShares U.S. Technology ETF",
-            "weight": "2.22"
+            "weight": "3.84"
           },
           {
             "name": "滙豐控股",
-            "weight": "1.95"
+            "weight": "1.83"
           },
           {
-            "name": "iShares MSCI India ETF",
-            "weight": "1.92"
+            "name": "iShares Core FTSE 100 UCITS ETF",
+            "weight": "1.7399999999999998"
+          },
+          {
+            "name": "阿里巴巴集團",
+            "weight": "1.7399999999999998"
           },
           {
             "name": "騰訊控股",
             "weight": "1.67"
           },
           {
-            "name": "阿里巴巴集團",
-            "weight": "1.43"
+            "name": "iShares U.S. Industrials ETF",
+            "weight": "1.6500000000000001"
           },
           {
             "name": "iShares U.S. Financials ETF",
-            "weight": "1.2"
-          },
-          {
-            "name": "台灣積體電路製造股份",
-            "weight": "1.0999999999999999"
-          },
-          {
-            "name": "HSBC Term Deposit 3.34% 02/07/2026",
-            "weight": "1.09"
+            "weight": "1.49"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "其他亞太股票",
-            "weight": "23.3"
+            "weight": "27.3"
           },
           {
             "name": "北美洲股票",
-            "weight": "19.6"
+            "weight": "21.7"
           },
           {
             "name": "歐洲股票",
-            "weight": "18.3"
+            "weight": "18.1"
           },
           {
             "name": "香港股票",
-            "weight": "17.3"
+            "weight": "16.2"
           },
           {
             "name": "日本股票",
-            "weight": "11.7"
+            "weight": "12.8"
           },
           {
             "name": "現金",
-            "weight": "6.4"
+            "weight": "2.8"
           },
           {
             "name": "國際債券",
-            "weight": "2.8"
+            "weight": "0.5"
           },
           {
             "name": "港元債券",
@@ -192,7 +192,7 @@
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF進取基金 <%(SHK124)%>",
     "displayFrontEnd": false,
     "productsId": [

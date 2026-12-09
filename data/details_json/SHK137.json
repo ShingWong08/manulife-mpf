@@ -110,89 +110,89 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "Eli Lilly and Co.",
-            "weight": "9.78"
+            "weight": "9.39"
           },
           {
             "name": "Johnson & Johnson",
-            "weight": "7.290000000000001"
+            "weight": "7.9"
+          },
+          {
+            "name": "Merck & Co., Inc.",
+            "weight": "5.55"
           },
           {
             "name": "AbbVie Inc.",
-            "weight": "5.18"
-          },
-          {
-            "name": "AstraZeneca PLC",
-            "weight": "5.08"
+            "weight": "5.35"
           },
           {
             "name": "Amgen Inc.",
-            "weight": "4.16"
+            "weight": "4.8"
           },
           {
-            "name": "UnitedHealth Group Inc.",
-            "weight": "3.19"
+            "name": "AstraZeneca PLC",
+            "weight": "4.36"
           },
           {
-            "name": "Roche Holding Ltd",
-            "weight": "3.17"
-          },
-          {
-            "name": "Vertex Pharmaceuticals Inc.",
-            "weight": "2.85"
+            "name": "Thermo Fisher Scientific Inc.",
+            "weight": "3.25"
           },
           {
             "name": "Medtronic Plc",
-            "weight": "2.82"
+            "weight": "3.15"
+          },
+          {
+            "name": "Vertex Pharmaceuticals",
+            "weight": "2.93"
           },
           {
             "name": "Stryker Corp.",
-            "weight": "2.73"
+            "weight": "2.84"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "藥物製造",
-            "weight": "53.400000000000006"
+            "weight": "54.79999999999999"
           },
           {
             "name": "醫療設備",
-            "weight": "16.3"
+            "weight": "17.6"
           },
           {
             "name": "生物科技",
-            "weight": "11.7"
+            "weight": "10.6"
           },
           {
             "name": "康健護理管理服務",
-            "weight": "6.4"
+            "weight": "6.0"
           },
           {
             "name": "其他",
-            "weight": "4.399999999999982"
+            "weight": "4.600000000000004"
           },
           {
             "name": "藥物零售商",
-            "weight": "3.7000000000000006"
-          },
-          {
-            "name": "醫療供應",
-            "weight": "2.4"
+            "weight": "3.8"
           },
           {
             "name": "現金",
-            "weight": "1.7000000000000002"
+            "weight": "1.4"
+          },
+          {
+            "name": "醫療供應",
+            "weight": "1.2"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF康健護理基金 <%(SHK137)%>",
     "displayFrontEnd": false,
     "productsId": [

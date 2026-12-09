@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "17.091",
+      "asOfDate": "2026-12-08",
+      "price": "17.137",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.03999999999999915",
-      "changePercent": "-0.2334948339267944",
+      "changePrice": "0.045999999999999375",
+      "changePercent": "0.26914750453454667",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,89 +110,89 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "iShares Treasury Bond ETF",
-            "weight": "2.7199999999999998"
+            "name": "iShares MSCI South Korea ETF",
+            "weight": "3.15"
           },
           {
-            "name": "HSBC Term Deposit 3.12% 02/07/2026",
-            "weight": "2.36"
+            "name": "iShares MSCI Taiwan ETF",
+            "weight": "2.77"
           },
           {
-            "name": "iShares U.S. Technology ETF",
-            "weight": "2.11"
+            "name": "Invesco QQQ Trust",
+            "weight": "2.05"
           },
           {
-            "name": "iShares MSCI India ETF",
-            "weight": "1.72"
+            "name": "iShares U.S. Industrials ETF",
+            "weight": "1.46"
           },
           {
             "name": "Lyxor Core MSCI World (DR) UCITS ETF",
-            "weight": "1.48"
-          },
-          {
-            "name": "HSBC Term Deposit 3.34% 02/07/2026",
-            "weight": "1.1199999999999999"
+            "weight": "1.34"
           },
           {
             "name": "台灣積體電路製造股份",
-            "weight": "1.0999999999999999"
-          },
-          {
-            "name": "SK Hynix Inc.",
-            "weight": "1.05"
+            "weight": "1.12"
           },
           {
             "name": "Samsung Electronics Co. Ltd.",
-            "weight": "1.05"
+            "weight": "1.06"
           },
           {
             "name": "Hong Kong Government Bond 2.02% 07/03/2034",
-            "weight": "1.04"
+            "weight": "1.02"
+          },
+          {
+            "name": "iShares U.S. Financials ETF",
+            "weight": "0.9399999999999998"
+          },
+          {
+            "name": "iShares US BM ETF",
+            "weight": "0.9399999999999998"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "國際債券",
-            "weight": "27.500000000000004"
+            "weight": "26.200000000000003"
           },
           {
             "name": "港元債券",
-            "weight": "24.8"
+            "weight": "25.6"
           },
           {
             "name": "其他亞太股票",
-            "weight": "15.5"
+            "weight": "18.6"
           },
           {
             "name": "北美洲股票",
-            "weight": "11.7"
+            "weight": "12.3"
           },
           {
             "name": "香港股票",
-            "weight": "8.2"
-          },
-          {
-            "name": "現金",
-            "weight": "7.200000000000001"
+            "weight": "7.3"
           },
           {
             "name": "歐洲股票",
-            "weight": "4.9"
+            "weight": "5.5"
+          },
+          {
+            "name": "現金",
+            "weight": "3.4000000000000004"
           },
           {
             "name": "日本股票",
-            "weight": "0.1"
+            "weight": "1.0"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF 2025退休基金 <%(SHK140)%>",
     "displayFrontEnd": false,
     "productsId": [

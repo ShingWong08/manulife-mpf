@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "12.997",
+      "asOfDate": "2026-12-08",
+      "price": "12.987",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.005000000000000782",
-      "changePercent": "-0.0384556222119734",
+      "changePrice": "-0.009999999999999787",
+      "changePercent": "-0.07694083249980602",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,60 +110,60 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "JPMorgan Chase & Co. 3.5% 27/07/2028",
-            "weight": "3.4610000000000003"
+            "weight": "3.31345618635711"
           },
           {
             "name": "China Cinda (2020) I Management Ltd. 2.58% 25/06/2028",
-            "weight": "3.243"
+            "weight": "3.12076005320703"
           },
           {
-            "name": "The Bank Of East Asia, Limited 2.95% 09/09/2029",
-            "weight": "2.612"
-          },
-          {
-            "name": "Nestle Finance International Ltd. 2.8% 29/05/2035",
-            "weight": "2.4459999999999997"
+            "name": "The Bank of East Asia, Limited 2.95% 09/09/2029",
+            "weight": "2.50494717219335"
           },
           {
             "name": "Swire Properties MTN Financing Ltd. 2.85% 22/07/2030",
-            "weight": "2.36"
+            "weight": "2.27762056914812"
           },
           {
             "name": "Far East Horizon Limited 4.25% 14/02/2028",
-            "weight": "2.1260000000000003"
+            "weight": "2.03881829824702"
           },
           {
             "name": "ICBC Ltd. 2.0% 21/05/2028",
-            "weight": "2.073"
+            "weight": "1.9919614525250997"
           },
           {
-            "name": "AIA Group Ltd. 2.88% 30/04/2036",
-            "weight": "1.897"
-          },
-          {
-            "name": "Baidu, Inc. 2.7% 12/03/2030",
-            "weight": "1.757"
+            "name": "Prologis, L.P. 3.25% 11/09/2029",
+            "weight": "1.7952879076008998"
           },
           {
             "name": "China Resources Land Limited 2.4% 20/11/2030",
-            "weight": "1.7469999999999999"
+            "weight": "1.70791056007039"
+          },
+          {
+            "name": "Baidu, Inc. 2.7% 12/03/2030",
+            "weight": "1.6801119997762501"
+          },
+          {
+            "name": "Societe Generale SA 3.55% 16/06/2029",
+            "weight": "1.6413673134122497"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "人民幣債券",
-            "weight": "85.4"
+            "weight": "85.7"
           },
           {
             "name": "港元債券",
-            "weight": "12.0"
+            "weight": "11.6"
           },
           {
             "name": "美元債券",
@@ -171,12 +171,12 @@
           },
           {
             "name": "現金",
-            "weight": "0.8"
+            "weight": "1.0"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF人民幣債券基金 <%(SHK147)%>",
     "displayFrontEnd": false,
     "productsId": [

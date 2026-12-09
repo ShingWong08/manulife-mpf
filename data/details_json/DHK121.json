@@ -89,73 +89,73 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "Hong Kong Government Bond 0.0% 08/07/2026",
-            "weight": "1.5879999999999999"
+            "name": "Hong Kong Government Bond 0% 11/11/2026",
+            "weight": "2.48451404881345"
           },
           {
-            "name": "Hong Kong Government Bond 0.0% 15/07/2026",
-            "weight": "1.587"
+            "name": "Hong Kong Government Bond 0% 21/10/2026",
+            "weight": "1.65886771315248"
           },
           {
-            "name": "Hong Kong Government Bond 0.0% 02/07/2026",
-            "weight": "1.482"
+            "name": "Hong Kong Government Bond 0% 04/11/2026",
+            "weight": "1.65720651976859"
           },
           {
-            "name": "Hong Kong Government Bond 0.0% 29/07/2026",
-            "weight": "1.48"
+            "name": "Hong Kong Government Bond 0% 07/10/2026",
+            "weight": "1.55677699725379"
+          },
+          {
+            "name": "Hong Kong Government Bond 0% 14/10/2026",
+            "weight": "1.55596716547914"
+          },
+          {
+            "name": "Korea Hydro & Nuclear Power Co., Ltd. 3.35% 13/03/2028",
+            "weight": "1.49019931620899"
+          },
+          {
+            "name": "Hong Kong Government Bond 0% 28/10/2026",
+            "weight": "1.45081154778718"
           },
           {
             "name": "Commonwealth Bank of Australia 5.145% 06/04/2033",
-            "weight": "1.3379999999999999"
+            "weight": "1.31145726026375"
+          },
+          {
+            "name": "HLP Finance Ltd. 2.28% 05/02/2027",
+            "weight": "1.23029454148381"
           },
           {
             "name": "BMW Finance N.V. 3.59% 04/10/2029",
-            "weight": "1.236"
-          },
-          {
-            "name": "Hlp Finance Ltd. 2.28% 05/02/2027",
-            "weight": "1.228"
-          },
-          {
-            "name": "Hong Kong Government Bond 2.76% 25/04/2028",
-            "weight": "1.134"
-          },
-          {
-            "name": "Hong Kong Government Bond 0.0% 22/07/2026",
-            "weight": "1.11"
-          },
-          {
-            "name": "Industrial & Commercial Bank of China Ltd. 0% 28/07/2026",
-            "weight": "1.057"
+            "weight": "1.2066540105593"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "港元債券",
-            "weight": "81.11294684699993"
+            "weight": "78.05159676702115"
           },
           {
             "name": "美元債券",
-            "weight": "21.68660584900002"
-          },
-          {
-            "name": "其他",
-            "weight": "0.129514682"
+            "weight": "21.6176916009628"
           },
           {
             "name": "現金",
-            "weight": "-2.9404034118"
+            "weight": "0.18780491428328272"
+          },
+          {
+            "name": "其他",
+            "weight": "0.13379673437870235"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF利息基金*** <%(DHK121)%>",
     "displayFrontEnd": false,
     "productsId": [

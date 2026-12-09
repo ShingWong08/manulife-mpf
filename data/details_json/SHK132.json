@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "15.853",
+      "asOfDate": "2026-12-08",
+      "price": "15.862",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "0.023999999999999133",
-      "changePercent": "0.15162044348979173",
+      "changePrice": "0.009000000000000341",
+      "changePercent": "0.05677158897369798",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,73 +110,73 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "Hong Kong Government Bond 2.02% 07/03/2034",
-            "weight": "3.7990000000000004"
+            "weight": "3.70574455096115"
           },
           {
-            "name": "GPT RE Ltd 2.2% 18/11/2030",
-            "weight": "2.089"
+            "name": "GPT RE Ltd. 2.2% 18/11/2030",
+            "weight": "2.12504704505454"
           },
           {
             "name": "NBN Co. Ltd. 4.8% 07/12/2033",
-            "weight": "2.086"
+            "weight": "2.1185523682927"
           },
           {
             "name": "AGI Finance Pty Ltd 4.66% 28/01/2032",
-            "weight": "2.061"
-          },
-          {
-            "name": "Ausgrid Finance Pty Ltd. 4.51% 03/03/2030",
-            "weight": "2.022"
+            "weight": "2.09370508441674"
           },
           {
             "name": "Hong Kong Mortgage Corporation Ltd. 3.45% 17/10/2029",
-            "weight": "2.012"
+            "weight": "2.08411244936392"
+          },
+          {
+            "name": "Ausgrid Finance Pty Ltd. 4.51% 03/03/2030",
+            "weight": "1.9398314766673599"
+          },
+          {
+            "name": "HKCG (Finance) Ltd. 1.98% 08/10/2030",
+            "weight": "1.83474634532863"
           },
           {
             "name": "AIA Group Ltd. 3.78% 10/09/2029",
-            "weight": "1.8290000000000002"
-          },
-          {
-            "name": "HKCG (Finance) Ltd.  1.98% 08/10/2030",
-            "weight": "1.828"
+            "weight": "1.8338691380982"
           },
           {
             "name": "Standard Chartered Plc 3.996% 28/05/2030",
-            "weight": "1.765"
+            "weight": "1.8130248672383598"
           },
           {
             "name": "Commonwealth Bank of Australia 4.22% 04/03/2035",
-            "weight": "1.762"
+            "weight": "1.7364890209967403"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "港元債券",
-            "weight": "86.1"
+            "weight": "86.0"
           },
           {
             "name": "美元債券",
-            "weight": "12.1"
+            "weight": "12.6"
           },
           {
             "name": "現金",
-            "weight": "1.5"
+            "weight": "1.2"
           },
           {
             "name": "其他",
-            "weight": "0.30000000000000027"
+            "weight": "0.20000000000000018"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF香港債券基金 <%(SHK132)%>",
     "displayFrontEnd": false,
     "productsId": [

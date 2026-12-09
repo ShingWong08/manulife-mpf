@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "38.078",
+      "asOfDate": "2026-12-08",
+      "price": "38.195",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.13700000000000045",
-      "changePercent": "-0.35849797200052447",
+      "changePrice": "0.11699999999999733",
+      "changePercent": "0.3072640369767249",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,93 +110,93 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "南方東英富時香港股票ETF",
-            "weight": "12.18"
+            "name": "南方東英富時⾹港股票 ETF",
+            "weight": "18.52"
           },
           {
-            "name": "HSBC Japan Index Fund Institutional Accumulation HKD",
-            "weight": "5.83"
+            "name": "HSBC Japan Index Fund – Institutional Accumulation HKD",
+            "weight": "6.21"
           },
           {
-            "name": "Invesco QQQ Trust",
-            "weight": "4.72"
+            "name": "HSBC European Index Fund – Institutional Accumulation HKD",
+            "weight": "3.6799999999999997"
           },
           {
-            "name": "安碩核心滬深300 ETF",
-            "weight": "4.21"
+            "name": "HSBC American Index Fund – Institutional Accumulation HKD",
+            "weight": "3.07"
           },
           {
-            "name": "HSBC European Index Fund Institutional Accumulation HKD",
-            "weight": "4.01"
+            "name": "iShares Global Tech ETF (IXN)",
+            "weight": "3.05"
           },
           {
-            "name": "HSBC American Index Fund Institutional Accumulation HKD",
-            "weight": "3.3000000000000003"
+            "name": "Franklin FTSE Taiwan UCITS ETF",
+            "weight": "2.66"
           },
           {
             "name": "iShares U.S. Technology ETF",
-            "weight": "2.92"
+            "weight": "2.52"
           },
           {
-            "name": "盈富基金",
-            "weight": "2.54"
+            "name": "iShares Global Energy ETF",
+            "weight": "1.48"
+          },
+          {
+            "name": "Samsung Electronics Co. Ltd.",
+            "weight": "0.86"
           },
           {
             "name": "SK Hynix Inc.",
-            "weight": "1.43"
-          },
-          {
-            "name": "台灣積體電路製造股份",
-            "weight": "1.39"
+            "weight": "0.8199999999999998"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "美洲股票",
-            "weight": "20.8"
-          },
-          {
             "name": "香港股票",
-            "weight": "17.1"
+            "weight": "22.1"
           },
           {
-            "name": "其他亞太股票",
-            "weight": "16.4"
+            "name": "美洲股票",
+            "weight": "16.6"
           },
           {
             "name": "歐洲股票",
-            "weight": "15.6"
+            "weight": "15.5"
           },
           {
             "name": "日本股票",
-            "weight": "12.2"
+            "weight": "12.9"
           },
           {
-            "name": "中國在岸股票",
-            "weight": "10.9"
-          },
-          {
-            "name": "債券",
-            "weight": "3.8"
+            "name": "其他亞太股票",
+            "weight": "12.6"
           },
           {
             "name": "現金及其他",
-            "weight": "2.6999999999999913"
+            "weight": "6.999999999999984"
+          },
+          {
+            "name": "中國在岸股票",
+            "weight": "5.9"
           },
           {
             "name": "其他股票",
-            "weight": "0.5"
+            "weight": "5.1"
+          },
+          {
+            "name": "債券",
+            "weight": "2.3"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF富達增長基金 <%(SHK134)%>",
     "displayFrontEnd": false,
     "productsId": [

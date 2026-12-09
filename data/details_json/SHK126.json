@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "20.74",
+      "asOfDate": "2026-12-08",
+      "price": "20.986",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "0.05799999999999983",
-      "changePercent": "0.28043709505850417",
+      "changePrice": "0.24600000000000222",
+      "changePercent": "1.1861137897782172",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,105 +110,105 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "滙豐控股",
-            "weight": "9.66"
-          },
-          {
-            "name": "騰訊控股",
-            "weight": "8.200000000000001"
+            "weight": "9.49"
           },
           {
             "name": "阿里巴巴集團",
-            "weight": "7.07"
+            "weight": "8.91"
+          },
+          {
+            "name": "騰訊控股",
+            "weight": "8.82"
           },
           {
             "name": "中國建設銀行",
-            "weight": "4.82"
+            "weight": "5.55"
           },
           {
             "name": "友邦保險",
-            "weight": "4.15"
+            "weight": "3.7900000000000005"
           },
           {
             "name": "工商銀行",
-            "weight": "3.0700000000000003"
+            "weight": "3.16"
           },
           {
             "name": "香港交易所",
-            "weight": "2.54"
+            "weight": "2.75"
           },
           {
             "name": "中國平安保險",
-            "weight": "2.34"
+            "weight": "2.09"
           },
           {
-            "name": "建滔積層板控股有限公司",
-            "weight": "1.81"
+            "name": "比亞迪",
+            "weight": "1.46"
           },
           {
-            "name": "比亞迪股份有限公司",
-            "weight": "1.5"
+            "name": "美團",
+            "weight": "1.42"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "金融",
-            "weight": "32.0"
+            "weight": "33.3"
           },
           {
             "name": "科技",
-            "weight": "21.9"
+            "weight": "20.1"
           },
           {
             "name": "生活消費品",
-            "weight": "17.3"
-          },
-          {
-            "name": "工業",
-            "weight": "6.4"
+            "weight": "18.7"
           },
           {
             "name": "醫療保健",
-            "weight": "4.6"
+            "weight": "7.000000000000001"
+          },
+          {
+            "name": "工業",
+            "weight": "4.7"
           },
           {
             "name": "原材料",
-            "weight": "4.1"
+            "weight": "4.5"
           },
           {
             "name": "地產",
-            "weight": "3.2"
+            "weight": "2.8"
           },
           {
             "name": "能源",
             "weight": "2.8"
           },
           {
-            "name": "電訊",
+            "name": "公用事業",
             "weight": "2.3"
           },
           {
-            "name": "公用事業",
-            "weight": "2.1"
+            "name": "生活必需品",
+            "weight": "1.5"
           },
           {
             "name": "現金",
-            "weight": "2.1"
+            "weight": "1.2"
           },
           {
-            "name": "生活必需品",
-            "weight": "1.3"
+            "name": "電訊",
+            "weight": "1.0"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF香港股票基金 <%(SHK126)%>",
     "displayFrontEnd": false,
     "productsId": [

@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "17.1",
+      "asOfDate": "2026-12-08",
+      "price": "17.12",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "0.0010000000000012221",
-      "changePercent": "0.005848295221949951",
+      "changePrice": "0.019999999999999574",
+      "changePercent": "0.11695906432748286",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,89 +110,89 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "Hong Kong Government Bond 2.02% 07/03/2034",
-            "weight": "2.4299999999999997"
+            "weight": "2.36"
           },
           {
             "name": "General Property Trust 2.2% 18/11/2030",
-            "weight": "1.34"
+            "weight": "1.33"
           },
           {
-            "name": "NBN Co Ltd. 4.8% 07/12/2033",
-            "weight": "1.3299999999999998"
+            "name": "NBN Co. Ltd. 4.8% 07/12/2033",
+            "weight": "1.3"
           },
           {
             "name": "AGI Finance Pty Ltd 4.66% 28/01/2032",
-            "weight": "1.32"
+            "weight": "1.29"
           },
           {
             "name": "AIA Group Ltd. 3.78% 10/09/2029",
             "weight": "1.29"
           },
           {
-            "name": "Ausgrid Finance Pty Ltd. 4.51% 03/03/2030",
-            "weight": "1.29"
+            "name": "Hong Kong Mortgage Corporation Ltd. 3.45% 17/10/2029",
+            "weight": "1.28"
           },
           {
-            "name": "Hong Kong Mortgage Corporation Ltd. 3.45% 17/10/2029",
-            "weight": "1.29"
+            "name": "Korea Hydro & Nuclear Power Co., Ltd. 3.35% 13/03/2028",
+            "weight": "1.21"
+          },
+          {
+            "name": "Ausgrid Finance Pty Ltd. 4.51% 03/03/2030",
+            "weight": "1.2"
           },
           {
             "name": "HKCG (Finance) Ltd. 1.98% 08/10/2030",
-            "weight": "1.17"
-          },
-          {
-            "name": "Commonwealth Bank of Australia 4.22% 04/03/2035",
-            "weight": "1.13"
+            "weight": "1.16"
           },
           {
             "name": "Standard Chartered Plc 3.996% 28/05/2030",
-            "weight": "1.13"
+            "weight": "1.14"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "港元債券",
-            "weight": "61.199999999999996"
+            "weight": "60.4"
           },
           {
             "name": "國際債券",
-            "weight": "10.7"
+            "weight": "10.9"
           },
           {
             "name": "北美洲股票",
-            "weight": "8.2"
-          },
-          {
-            "name": "歐洲股票",
-            "weight": "5.6"
-          },
-          {
-            "name": "香港股票",
-            "weight": "5.3"
+            "weight": "9.2"
           },
           {
             "name": "日本股票",
+            "weight": "5.3"
+          },
+          {
+            "name": "香港股票",
             "weight": "5.2"
           },
           {
-            "name": "現金",
-            "weight": "2.7"
+            "name": "歐洲股票",
+            "weight": "4.7"
           },
           {
             "name": "其他亞太股票",
-            "weight": "1.1"
+            "weight": "2.5"
+          },
+          {
+            "name": "現金",
+            "weight": "1.9"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF穩健基金** <%(SHK122)%>",
     "displayFrontEnd": false,
     "productsId": [

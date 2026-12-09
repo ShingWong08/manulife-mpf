@@ -110,65 +110,65 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "Hong Kong Government Bond 0.0% 08/07/2026",
-            "weight": "3.88"
+            "name": "Hong Kong Government Bond 0% 11/11/2026",
+            "weight": "6.04015501915688"
           },
           {
-            "name": "Hong Kong Government Bond 0.0% 15/07/2026",
-            "weight": "3.879"
+            "name": "Hong Kong Government Bond 0% 21/10/2026",
+            "weight": "4.03292699912992"
           },
           {
-            "name": "Hong Kong Government Bond 0.0% 02/07/2026",
-            "weight": "3.6220000000000003"
+            "name": "Hong Kong Government Bond 0% 04/11/2026",
+            "weight": "4.02884925734483"
           },
           {
-            "name": "Hong Kong Government Bond 0.0% 29/07/2026",
-            "weight": "3.617"
+            "name": "Hong Kong Government Bond 0% 07/10/2026",
+            "weight": "3.7847297949337904"
           },
           {
-            "name": "Hong Kong Government Bond 0.0% 22/07/2026",
-            "weight": "2.714"
+            "name": "Hong Kong Government Bond 0% 14/10/2026",
+            "weight": "3.7827805031460606"
           },
           {
-            "name": "Industrial & Commercial Bank of China Ltd. 0% 28/07/2026",
-            "weight": "2.582"
+            "name": "Hong Kong Government Bond 0% 28/10/2026",
+            "weight": "3.52706243917862"
           },
           {
-            "name": "Toronto-dominion Bank 0% 08/03/2027",
-            "weight": "2.5250000000000004"
+            "name": "China Construction Bank Corp. 0% 02/12/2026",
+            "weight": "2.51071305615194"
           },
           {
-            "name": "Bank of China (Hong Kong) 0% 07/08/2026",
-            "weight": "2.504"
+            "name": "Toronto-Dominion Bank 0% 08/03/2027",
+            "weight": "2.48319586916781"
           },
           {
-            "name": "BNP Paribas 0% 20/08/2026",
-            "weight": "2.061"
+            "name": "National Australia Bank 0% 08/03/2027",
+            "weight": "1.78968150513471"
           },
           {
-            "name": "United Overseas Bank (HK) 0% 22/08/2026",
-            "weight": "2.06"
+            "name": "Nanyang Commercial Bank (China) Ltd. 0% 07/10/2026",
+            "weight": "1.7652975681348297"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "港元債券",
-            "weight": "93.1"
+            "weight": "85.8"
           },
           {
             "name": "現金及存款",
-            "weight": "6.9"
+            "weight": "14.2"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF保守基金 ^ <%(SHK125)%>",
     "displayFrontEnd": false,
     "productsId": [

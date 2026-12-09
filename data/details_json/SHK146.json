@@ -110,89 +110,89 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "Government of The Philippines 4.375% 05/03/2030",
-            "weight": "1.83"
+            "name": "Export-import Bank of Korea 2.5% 29/06/2041",
+            "weight": "1.92124358751959"
           },
           {
             "name": "Government of Malaysia 3.336% 15/05/2030",
-            "weight": "1.806"
+            "weight": "1.88121179887005"
+          },
+          {
+            "name": "Government of The Philippines 4.375% 05/03/2030",
+            "weight": "1.8511676918933697"
+          },
+          {
+            "name": "Woori Bank Co., Ltd. 5.125% 06/08/2028",
+            "weight": "1.7265879245382798"
+          },
+          {
+            "name": "ICICI Bank Limited 5.352% 13/08/2031",
+            "weight": "1.6755487586874298"
           },
           {
             "name": "Macquarie Group Ltd. 6.255% 07/12/2034",
-            "weight": "1.6049999999999998"
+            "weight": "1.57108807232345"
+          },
+          {
+            "name": "HDFC Bank Ltd. 5.401% 26/08/2031",
+            "weight": "1.56743905871696"
           },
           {
             "name": "Hong Kong Mortgage Corporation Ltd. 4.875% 13/09/2028",
-            "weight": "1.49"
+            "weight": "1.53146861320262"
+          },
+          {
+            "name": "Cathaylife Singapore Pte. Ltd. 5.5% 29/04/2041",
+            "weight": "1.40993282726402"
           },
           {
             "name": "Standard Chartered Plc 6.228% 21/01/2036",
-            "weight": "1.442"
-          },
-          {
-            "name": "Khazanah Capital Ltd 4.876% 01/06/2033",
-            "weight": "1.376"
-          },
-          {
-            "name": "The Bank Of East Asia, Limited 5.375% 13/05/2032",
-            "weight": "1.375"
-          },
-          {
-            "name": "Government of Philippines 5.6% 14/05/2049",
-            "weight": "1.3639999999999999"
-          },
-          {
-            "name": "Nippon Life Insurance Company 6.5% 30/04/2055",
-            "weight": "1.346"
-          },
-          {
-            "name": "Guangzhou Metro Investment Finance (BVI) Ltd. 2.31% 17/09/2030",
-            "weight": "1.333"
+            "weight": "1.40737487666593"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "美元債券",
-            "weight": "87.0"
-          },
-          {
-            "name": "現金",
-            "weight": "3.6000000000000005"
+            "weight": "86.9"
           },
           {
             "name": "人民幣債券",
-            "weight": "2.4"
+            "weight": "3.2"
           },
           {
             "name": "印度債券",
-            "weight": "2.4"
+            "weight": "2.5"
           },
           {
-            "name": "澳元債券",
-            "weight": "2.1"
+            "name": "現金",
+            "weight": "2.3"
           },
           {
             "name": "馬幣債券",
+            "weight": "1.9"
+          },
+          {
+            "name": "澳元債券",
             "weight": "1.8000000000000003"
+          },
+          {
+            "name": "星加坡債券",
+            "weight": "0.7"
           },
           {
             "name": "菲律賓債券",
             "weight": "0.7"
-          },
-          {
-            "name": "印尼盾債券",
-            "weight": "0.0"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF可持續亞太債券基金 <%(SHK146)%>",
     "displayFrontEnd": false,
     "productsId": [

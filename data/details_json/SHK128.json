@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "43.446",
+      "asOfDate": "2026-12-08",
+      "price": "43.757",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.37000000000000455",
-      "changePercent": "-0.8444403870732257",
+      "changePrice": "0.31099999999999994",
+      "changePercent": "0.7158311467108593",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,101 +110,101 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "台灣積體電路製造股份",
-            "weight": "7.568"
+            "weight": "7.54016523103091"
           },
           {
             "name": "Samsung Electronics Co. Ltd.",
-            "weight": "7.202"
+            "weight": "7.10770531932411"
           },
           {
             "name": "SK Hynix Inc.",
-            "weight": "7.173"
+            "weight": "6.15883208924564"
           },
           {
             "name": "聯發科技",
-            "weight": "2.669"
+            "weight": "3.02149550460793"
           },
           {
             "name": "滙豐控股",
-            "weight": "2.0709999999999997"
-          },
-          {
-            "name": "日月光投資控股股份有限公司",
-            "weight": "1.756"
+            "weight": "2.11943044946433"
           },
           {
             "name": "騰訊控股",
-            "weight": "1.7149999999999999"
+            "weight": "2.03758162238356"
+          },
+          {
+            "name": "阿里巴巴集團",
+            "weight": "1.9361312354561"
           },
           {
             "name": "BHP Group Ltd",
-            "weight": "1.69"
+            "weight": "1.7758437950672799"
+          },
+          {
+            "name": "日月光投資控股",
+            "weight": "1.77273797187512"
           },
           {
             "name": "Advantech Co., Ltd.",
-            "weight": "1.533"
-          },
-          {
-            "name": "鴻海科技集團",
-            "weight": "1.512"
+            "weight": "1.71841909742103"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "中國",
-            "weight": "24.2"
+            "weight": "23.6"
           },
           {
             "name": "韓國",
-            "weight": "21.2"
+            "weight": "20.4"
           },
           {
             "name": "台灣",
-            "weight": "16.6"
+            "weight": "17.5"
           },
           {
             "name": "印度",
-            "weight": "12.5"
+            "weight": "13.4"
           },
           {
             "name": "澳洲",
-            "weight": "10.7"
+            "weight": "10.4"
           },
           {
             "name": "香港",
-            "weight": "5.5"
+            "weight": "5.9"
           },
           {
             "name": "現金",
-            "weight": "4.2"
+            "weight": "2.8"
           },
           {
             "name": "其他",
-            "weight": "2.599999999999991"
-          },
-          {
-            "name": "新加坡",
-            "weight": "0.9000000000000001"
+            "weight": "2.69999999999998"
           },
           {
             "name": "印尼",
-            "weight": "0.8"
+            "weight": "1.3"
+          },
+          {
+            "name": "新加坡",
+            "weight": "1.3"
           },
           {
             "name": "馬來西亞",
-            "weight": "0.8"
+            "weight": "0.7"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF亞太股票基金 <%(SHK128)%>",
     "displayFrontEnd": false,
     "productsId": [

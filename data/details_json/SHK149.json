@@ -102,77 +102,77 @@
     "paymentDate": "",
     "relatedProduct": [],
     "currency": "港元",
-    "riskRating": "4",
-    "riskRatingDescription": "4",
+    "riskRating": "3",
+    "riskRatingDescription": "3",
     "underlyingFundName": "",
     "underlyingFundLink": "",
     "classLaunchDate": "2017-04-01",
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "Nvidia Corporation",
-            "weight": "0.922"
+            "weight": "1.02"
           },
           {
-            "name": "Apple Inc.",
-            "weight": "0.827"
+            "name": "Apple",
+            "weight": "0.9199999999999999"
           },
           {
             "name": "Microsoft Corp.",
-            "weight": "0.549"
+            "weight": "0.73"
           },
           {
             "name": "Amazon.com, Inc.",
-            "weight": "0.455"
+            "weight": "0.45999999999999996"
           },
           {
             "name": "Alphabet Inc. A",
-            "weight": "0.407"
+            "weight": "0.38"
           },
           {
             "name": "台灣積體電路製造股份",
             "weight": "0.36"
           },
           {
-            "name": "Broadcom Inc.",
-            "weight": "0.34299999999999997"
-          },
-          {
             "name": "Alphabet Inc. C",
-            "weight": "0.326"
+            "weight": "0.31"
           },
           {
-            "name": "Government of the USA 0.625% 15/02/2035",
-            "weight": "0.297"
+            "name": "Broadcom Inc.",
+            "weight": "0.31"
           },
           {
-            "name": "Government of the USA 4.25% 15/05/2035",
-            "weight": "0.291"
+            "name": "Meta Platforms Inc.",
+            "weight": "0.31"
+          },
+          {
+            "name": "Government of the USA 4.625% 15/02/2035",
+            "weight": "0.27999999999999997"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "環球債券",
-            "weight": "75.4"
+            "weight": "75.6"
           },
           {
             "name": "環球股票",
-            "weight": "20.3"
+            "weight": "19.900000000000002"
           },
           {
             "name": "現金及其他",
-            "weight": "4.299999999999993"
+            "weight": "4.499999999999993"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF 65歲後基金 ## <%(SHK149/DIS149)%>",
     "displayFrontEnd": false,
     "productsId": [

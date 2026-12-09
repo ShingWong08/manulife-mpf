@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "18.473",
+      "asOfDate": "2026-12-08",
+      "price": "18.515",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.08999999999999986",
-      "changePercent": "-0.4848354253084085",
+      "changePrice": "0.04200000000000159",
+      "changePercent": "0.22735884804851186",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,69 +110,69 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "Nvidia Corporation",
-            "weight": "2.73"
+            "weight": "3.0476335143240543"
           },
           {
-            "name": "Apple Inc.",
-            "weight": "2.45"
+            "name": "Apple",
+            "weight": "2.7543597369377486"
           },
           {
             "name": "Microsoft Corp.",
-            "weight": "1.6199999999999999"
+            "weight": "2.179991326420435"
           },
           {
             "name": "Amazon.com, Inc.",
-            "weight": "1.35"
+            "weight": "1.385590130376936"
           },
           {
             "name": "Alphabet Inc. A",
-            "weight": "1.21"
+            "weight": "1.1472799574586097"
           },
           {
             "name": "台灣積體電路製造股份",
-            "weight": "1.08"
+            "weight": "1.0865738730164582"
           },
           {
             "name": "Broadcom Inc.",
-            "weight": "1.02"
+            "weight": "0.9299694060229183"
           },
           {
             "name": "Alphabet Inc. C",
-            "weight": "0.98"
-          },
-          {
-            "name": "Micron Technology",
-            "weight": "0.76"
+            "weight": "0.9222023791209476"
           },
           {
             "name": "Meta Platforms Inc.",
-            "weight": "0.73"
+            "weight": "0.9119864047360154"
+          },
+          {
+            "name": "Micron Technology",
+            "weight": "0.6834297864847726"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "環球股票",
-            "weight": "60.4"
+            "weight": "59.9"
           },
           {
             "name": "環球債券",
-            "weight": "36.0"
+            "weight": "36.4"
           },
           {
             "name": "現金及其他",
-            "weight": "3.600000000000003"
+            "weight": "3.7000000000000033"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF核心累積基金 ## <%(SHK148/DIS148)%>",
     "displayFrontEnd": false,
     "productsId": [

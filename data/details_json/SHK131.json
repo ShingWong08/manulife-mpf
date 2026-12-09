@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "30.476",
+      "asOfDate": "2026-12-08",
+      "price": "30.405",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.07000000000000028",
-      "changePercent": "-0.22916257447783764",
+      "changePrice": "-0.07099999999999795",
+      "changePercent": "-0.2329702060637812",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,92 +110,92 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "Renesas Electronics Corp",
-            "weight": "4.781"
-          },
-          {
             "name": "Sumitomo Mitsui Financial Group, Inc.",
-            "weight": "4.744000000000001"
-          },
-          {
-            "name": "TDK Corp",
-            "weight": "4.22"
+            "weight": "4.9825410064162"
           },
           {
             "name": "Japan Post Bank Co., Ltd.",
-            "weight": "4.195"
+            "weight": "4.68843133256128"
           },
           {
             "name": "Sony Group Corporation",
-            "weight": "4.035"
-          },
-          {
-            "name": "Toto Ltd.",
-            "weight": "3.9890000000000003"
+            "weight": "4.61967481476143"
           },
           {
             "name": "Hitachi, Ltd.",
-            "weight": "3.666"
-          },
-          {
-            "name": "Tokyo Ohka Kogyo Co., Ltd.",
-            "weight": "3.601"
-          },
-          {
-            "name": "Toyota Motor Corp.",
-            "weight": "3.345"
+            "weight": "4.20413470996627"
           },
           {
             "name": "Recruit Holdings Co., Ltd.",
-            "weight": "2.999"
+            "weight": "4.00052437346562"
+          },
+          {
+            "name": "TDK Corp",
+            "weight": "3.63826749823861"
+          },
+          {
+            "name": "Toyota Motor Corp.",
+            "weight": "3.5036503220649906"
+          },
+          {
+            "name": "Renesas Electronics Corp",
+            "weight": "3.3104174051445905"
+          },
+          {
+            "name": "NEC Corporation",
+            "weight": "3.2630625863662903"
+          },
+          {
+            "name": "Tokyo Ohka Kogyo Co., Ltd.",
+            "weight": "2.77614443233101"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "工業",
-            "weight": "25.4"
+            "weight": "25.6"
           },
           {
             "name": "生活消費品",
-            "weight": "19.4"
+            "weight": "20.1"
           },
           {
             "name": "金融",
-            "weight": "17.2"
+            "weight": "18.099999999999998"
           },
           {
             "name": "科技",
-            "weight": "16.6"
+            "weight": "17.0"
           },
           {
             "name": "醫療保健",
-            "weight": "5.2"
+            "weight": "4.9"
           },
           {
             "name": "現金",
-            "weight": "4.0"
-          },
-          {
-            "name": "生活必需品",
-            "weight": "3.9"
+            "weight": "3.7000000000000006"
           },
           {
             "name": "原材料",
-            "weight": "3.6000000000000005"
+            "weight": "2.8"
+          },
+          {
+            "name": "生活必需品",
+            "weight": "2.8"
           },
           {
             "name": "電訊",
-            "weight": "2.4"
+            "weight": "2.8"
           },
           {
             "name": "地產",
-            "weight": "1.9"
+            "weight": "1.8000000000000003"
           },
           {
             "name": "公用事業",
@@ -204,7 +204,7 @@
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF日本股票基金 <%(SHK131)%>",
     "displayFrontEnd": false,
     "productsId": [

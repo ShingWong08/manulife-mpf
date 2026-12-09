@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "31.732",
+      "asOfDate": "2026-12-08",
+      "price": "31.961",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.5820000000000007",
-      "changePercent": "-1.801076932598876",
+      "changePrice": "0.2289999999999992",
+      "changePercent": "0.7216689776881358",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,96 +110,96 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "台灣積體電路製造股份",
-            "weight": "9.6"
+            "weight": "9.88"
           },
           {
             "name": "騰訊控股",
-            "weight": "6.3100000000000005"
+            "weight": "7.200000000000001"
           },
           {
             "name": "滙豐控股",
-            "weight": "5.16"
+            "weight": "6.419999999999999"
           },
           {
             "name": "阿里巴巴集團",
-            "weight": "4.04"
-          },
-          {
-            "name": "台達電子",
-            "weight": "3.54"
-          },
-          {
-            "name": "台光電子材料股份有限公司",
-            "weight": "2.22"
+            "weight": "5.95"
           },
           {
             "name": "聯發科技",
-            "weight": "1.8800000000000001"
+            "weight": "4.13"
           },
           {
-            "name": "香港交易所",
-            "weight": "1.53"
+            "name": "台達電子",
+            "weight": "3.5699999999999994"
           },
           {
-            "name": "欣興電子股份有限公司",
-            "weight": "1.44"
+            "name": "中國建設銀行",
+            "weight": "2.21"
           },
           {
             "name": "中信金控",
-            "weight": "1.4200000000000002"
+            "weight": "1.95"
+          },
+          {
+            "name": "台光電子材料",
+            "weight": "1.77"
+          },
+          {
+            "name": "日月光投資控股",
+            "weight": "1.58"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "科技",
-            "weight": "51.5"
+            "weight": "46.5"
           },
           {
             "name": "金融",
-            "weight": "15.8"
+            "weight": "22.4"
           },
           {
             "name": "生活消費品",
-            "weight": "9.9"
-          },
-          {
-            "name": "工業",
-            "weight": "6.1"
-          },
-          {
-            "name": "原材料",
-            "weight": "4.8"
-          },
-          {
-            "name": "電訊",
-            "weight": "3.5000000000000004"
+            "weight": "11.7"
           },
           {
             "name": "醫療保健",
-            "weight": "2.5"
+            "weight": "3.6000000000000005"
           },
           {
-            "name": "能源",
-            "weight": "2.1"
+            "name": "原材料",
+            "weight": "3.1"
           },
           {
-            "name": "地產",
-            "weight": "1.5"
+            "name": "電訊",
+            "weight": "2.8"
+          },
+          {
+            "name": "工業",
+            "weight": "2.7"
           },
           {
             "name": "現金",
-            "weight": "1.2"
+            "weight": "2.7"
+          },
+          {
+            "name": "地產",
+            "weight": "2.1"
           },
           {
             "name": "生活必需品",
-            "weight": "1.1"
+            "weight": "1.5"
+          },
+          {
+            "name": "能源",
+            "weight": "0.9000000000000001"
           },
           {
             "name": "公用事業",
@@ -208,7 +208,7 @@
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF中華威力基金 <%(SHK136)%>",
     "displayFrontEnd": false,
     "productsId": [

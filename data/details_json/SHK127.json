@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "29.937",
+      "asOfDate": "2026-12-08",
+      "price": "30.025",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "-0.2779999999999987",
-      "changePercent": "-0.9200728115174538",
+      "changePrice": "0.08799999999999741",
+      "changePercent": "0.2939506296556015",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,72 +110,72 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
-            "name": "Lyxor Core MSCI World (DR) UCITS ETF",
-            "weight": "3.88"
-          },
-          {
-            "name": "Amazon.com, Inc.",
-            "weight": "2.85"
+            "name": "Invesco QQQ Trust",
+            "weight": "3.6699999999999995"
           },
           {
             "name": "Microsoft Corp.",
-            "weight": "2.34"
+            "weight": "3.58"
+          },
+          {
+            "name": "Amazon.com, Inc.",
+            "weight": "2.94"
           },
           {
             "name": "Broadcom Inc.",
-            "weight": "2.09"
+            "weight": "2.93"
           },
           {
-            "name": "Alphabet Inc. A",
-            "weight": "1.82"
-          },
-          {
-            "name": "iShares U.S. Financials ETF",
-            "weight": "1.78"
-          },
-          {
-            "name": "Apple Inc.",
-            "weight": "1.51"
-          },
-          {
-            "name": "Nvidia Corporation",
-            "weight": "1.3599999999999999"
+            "name": "Lyxor Core MSCI World (DR) UCITS ETF",
+            "weight": "2.68"
           },
           {
             "name": "Meta Platforms Inc.",
-            "weight": "1.35"
+            "weight": "2.26"
           },
           {
-            "name": "iShares MSCI India ETF",
-            "weight": "1.2"
+            "name": "Nvidia Corporation",
+            "weight": "2.22"
+          },
+          {
+            "name": "Alphabet Inc. A",
+            "weight": "2.01"
+          },
+          {
+            "name": "iShares MSCI South Korea ETF",
+            "weight": "2.0"
+          },
+          {
+            "name": "Apple Inc.",
+            "weight": "1.8900000000000001"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "北美洲股票",
-            "weight": "58.5"
-          },
-          {
-            "name": "歐洲股票",
-            "weight": "17.2"
+            "weight": "60.5"
           },
           {
             "name": "其他亞太股票",
-            "weight": "15.7"
+            "weight": "16.3"
+          },
+          {
+            "name": "歐洲股票",
+            "weight": "15.2"
           },
           {
             "name": "日本股票",
-            "weight": "5.0"
+            "weight": "6.0"
           },
           {
             "name": "現金",
-            "weight": "3.0"
+            "weight": "1.5"
           },
           {
             "name": "香港股票",
@@ -183,12 +183,12 @@
           },
           {
             "name": "其他",
-            "weight": "0.3"
+            "weight": "0.0"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF國際股票基金 <%(SHK127)%>",
     "displayFrontEnd": false,
     "productsId": [

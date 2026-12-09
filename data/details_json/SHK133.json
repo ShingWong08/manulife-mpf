@@ -57,21 +57,21 @@
       "latest": ""
     },
     "nav": {
-      "asOfDate": "2026-12-07",
-      "price": "15.212",
+      "asOfDate": "2026-12-08",
+      "price": "15.222",
       "currency": "港元",
       "aum": "",
       "aumCurrency": "",
       "redemptionPrice": "",
       "prevPrice": "",
-      "changePrice": "0.022999999999999687",
-      "changePercent": "0.1514253736256481",
+      "changePrice": "0.009999999999999787",
+      "changePercent": "0.06573757559821053",
       "offerPrice": "",
       "offer3Price": "",
       "offer5Price": "",
       "fundIntRate": "0",
       "dividendAnnuYield": "",
-      "asOfDateInt": "2026-12-07",
+      "asOfDateInt": "2026-12-08",
       "fundSuspendInd": "N",
       "fundInterestInd": "N",
       "dividendRecordDate": "",
@@ -110,89 +110,89 @@
     "dividendLink": "",
     "fundHoldingBreakdowns": {
       "top10Holdings": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "Government of the USA 3.0% 15/02/2049",
-            "weight": "3.071"
+            "weight": "2.91652448223461"
           },
           {
             "name": "Government of the USA 4.375% 15/05/2034",
-            "weight": "2.856"
+            "weight": "2.87632393007866"
           },
           {
             "name": "Government of the USA 1.875% 15/02/2032",
-            "weight": "2.471"
-          },
-          {
-            "name": "Government of the USA 0.5% 30/06/2027",
-            "weight": "2.436"
+            "weight": "2.49238135016959"
           },
           {
             "name": "Government of the USA 1.375% 15/11/2031",
-            "weight": "2.165"
+            "weight": "2.4498528497472"
           },
           {
             "name": "Government of the USA 0.625% 15/05/2030",
-            "weight": "1.846"
+            "weight": "1.8947861199500897"
           },
           {
             "name": "Government of the USA 2.5% 15/02/2045",
-            "weight": "1.8110000000000002"
+            "weight": "1.7295452347338698"
           },
           {
             "name": "Government of the United Kingdom 4.625% 31/01/2034",
-            "weight": "1.229"
-          },
-          {
-            "name": "Government of Germany  0% 15/02/2032",
-            "weight": "1.141"
+            "weight": "1.24658590697884"
           },
           {
             "name": "Government of the USA 1.125% 31/08/2028",
-            "weight": "1.0210000000000001"
+            "weight": "1.06228594486281"
+          },
+          {
+            "name": "Government of the USA 0.5% 30/06/2027",
+            "weight": "1.02682110869501"
+          },
+          {
+            "name": "Government of the USA 4.125% 31/03/2029",
+            "weight": "1.01608548149084"
           }
         ]
       },
       "portfolioAllocation": {
-        "asOfDate": "2026-06-29T16:00:00.000Z",
+        "asOfDate": "2026-09-29T16:00:00.000Z",
         "data": [
           {
             "name": "美元債券",
-            "weight": "35.6"
+            "weight": "35.0"
           },
           {
             "name": "歐元債券",
-            "weight": "26.200000000000003"
+            "weight": "26.5"
           },
           {
             "name": "其他",
-            "weight": "10.499999999999988"
+            "weight": "11.800000000000011"
           },
           {
             "name": "日圓債券",
-            "weight": "7.7"
+            "weight": "8.3"
           },
           {
             "name": "英鎊債券",
-            "weight": "6.2"
+            "weight": "6.3"
           },
           {
             "name": "澳元債券",
-            "weight": "6.1"
+            "weight": "6.2"
           },
           {
             "name": "現金",
-            "weight": "5.2"
+            "weight": "3.3000000000000003"
           },
           {
             "name": "加元債券",
-            "weight": "2.5"
+            "weight": "2.6"
           }
         ]
       }
     },
-    "riskRatingAsOfDate": "2026-06-30T00:00:00.000Z",
+    "riskRatingAsOfDate": "2026-09-30T00:00:00.000Z",
     "displayName": "宏利MPF國際債券基金 <%(SHK133)%>",
     "displayFrontEnd": false,
     "productsId": [
