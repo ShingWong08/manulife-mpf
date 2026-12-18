@@ -274,7 +274,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -339,35 +339,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": 1.5594389154455
+          "value": 1.41782860723796
         },
         {
           "period": "y1",
-          "value": 5.99492925492762
+          "value": 5.84532374100719
         },
         {
           "period": "y3",
-          "value": 15.0363926859578
+          "value": 14.9210012426771
         },
         {
           "period": "y5",
-          "value": 10.5707704120809
+          "value": 10.4787097875245
         },
         {
           "period": "ytd",
-          "value": 5.26315789473684
+          "value": 5.15756985055229
         },
         {
           "period": "si",
-          "value": 29.6
+          "value": 29.47
         },
         {
           "period": "y10",
-          "value": 34.6073950976319
+          "value": 34.8084131611828
         }
       ]
     },
@@ -411,7 +411,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -476,35 +476,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -6.47845138388152
+          "value": -6.23680995223814
         },
         {
           "period": "y1",
-          "value": 0.722819593787349
+          "value": 1.27166936596486
         },
         {
           "period": "y3",
-          "value": 23.5147608233829
+          "value": 23.6759211779357
         },
         {
           "period": "y5",
-          "value": 4.57082609774251
+          "value": 4.44815639693144
         },
         {
           "period": "ytd",
-          "value": -0.11847639357857
+          "value": 0.0118476393578648
         },
         {
           "period": "si",
-          "value": 68.61
+          "value": 68.83
         },
         {
           "period": "y10",
-          "value": 51.9967547101776
+          "value": 52.0853977119178
         }
       ]
     },
@@ -548,7 +548,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -613,31 +613,31 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -6.62182047508933
+          "value": -6.42819568648081
         },
         {
           "period": "y1",
-          "value": -3.51867940920938
+          "value": -3.12602113059579
         },
         {
           "period": "y3",
-          "value": 4.17448405253285
+          "value": 4.29174484052532
         },
         {
           "period": "y5",
-          "value": -16.0619803476946
+          "value": -16.0785053783733
         },
         {
           "period": "ytd",
-          "value": -3.80075798592311
+          "value": -3.69247428262047
         },
         {
           "period": "si",
-          "value": -11.16
+          "value": -11.06
         },
         {
           "period": "y10",
@@ -685,7 +685,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -750,35 +750,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -9.68887475486299
+          "value": -7.85009335822887
         },
         {
           "period": "y1",
-          "value": -6.17032407279936
+          "value": -4.7373500620433
         },
         {
           "period": "y3",
-          "value": 28.441127694859
+          "value": 30.2088044625358
         },
         {
           "period": "y5",
-          "value": 19.6979276431331
+          "value": 23.6603787092386
         },
         {
           "period": "ytd",
-          "value": -6.54087705345144
+          "value": -5.25464169157778
         },
         {
           "period": "si",
-          "value": 240.78
+          "value": 245.47
         },
         {
           "period": "y10",
-          "value": 140.850943529578
+          "value": 144.736469254746
         }
       ]
     },
@@ -822,7 +822,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -887,35 +887,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": 1.38037335160128
+          "value": 0.936994040442318
         },
         {
           "period": "y1",
-          "value": 15.8026526859423
+          "value": 16.3061167784702
         },
         {
           "period": "y3",
-          "value": 74.5062201521137
+          "value": 72.7551441542362
         },
         {
           "period": "y5",
-          "value": 88.8711632952588
+          "value": 84.817711618519
         },
         {
           "period": "ytd",
-          "value": 17.0853277423949
+          "value": 15.9104394952332
         },
         {
           "period": "si",
-          "value": 195.98
+          "value": 193.01
         },
         {
           "period": "y10",
-          "value": 168.365218968175
+          "value": 163.593019071609
         }
       ]
     },
@@ -959,7 +959,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -1024,35 +1024,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": 13.1196032149153
+          "value": 13.4063828513263
         },
         {
           "period": "y1",
-          "value": 11.225359146861
+          "value": 12.3035873109991
         },
         {
           "period": "y3",
-          "value": 32.9680750184385
+          "value": 33.0383170020722
         },
         {
           "period": "y5",
-          "value": 29.5244611700308
+          "value": 28.4154857956472
         },
         {
           "period": "ytd",
-          "value": 11.5136520279226
+          "value": 11.5725604547731
         },
         {
           "period": "si",
-          "value": 278.6
+          "value": 278.8
         },
         {
           "period": "y10",
-          "value": 112.971817517016
+          "value": 112.617871576111
         }
       ]
     },
@@ -1096,7 +1096,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -1161,35 +1161,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -10.4538722885269
+          "value": -10.0900192274078
         },
         {
           "period": "y1",
-          "value": 0.488806334930114
+          "value": 1.43462827844607
         },
         {
           "period": "y3",
-          "value": 36.0645972599113
+          "value": 36.1771129790191
         },
         {
           "period": "y5",
-          "value": 13.1363161080843
+          "value": 12.9563546527587
         },
         {
           "period": "ytd",
-          "value": -0.397286821705423
+          "value": -0.31492248062015
         },
         {
           "period": "si",
-          "value": 105.58
+          "value": 105.75
         },
         {
           "period": "y10",
-          "value": 81.8648266100495
+          "value": 81.8382677861246
         }
       ]
     },
@@ -1233,7 +1233,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -1298,35 +1298,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -10.8174054493697
+          "value": -9.91400068799451
         },
         {
           "period": "y1",
-          "value": -15.605156821243
+          "value": -14.5913508577392
         },
         {
           "period": "y3",
-          "value": 24.484389782403
+          "value": 23.8789025543992
         },
         {
           "period": "y5",
-          "value": -7.29885867267861
+          "value": -8.05420967628678
         },
         {
           "period": "ytd",
-          "value": -15.1096774193548
+          "value": -15.5225806451613
         },
         {
           "period": "si",
-          "value": 31.58
+          "value": 30.94
         },
         {
           "period": "y10",
-          "value": 10.2287006785625
+          "value": 9.70174262734584
         }
       ]
     },
@@ -1370,7 +1370,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -1435,35 +1435,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -10.7597588885666
+          "value": -10.5353332902308
         },
         {
           "period": "y1",
-          "value": -0.219851510127578
+          "value": 0.716937186112521
         },
         {
           "period": "y3",
-          "value": 34.262851600388
+          "value": 34.2143549951503
         },
         {
           "period": "y5",
-          "value": 10.0007946598856
+          "value": 9.70823753270436
         },
         {
           "period": "ytd",
-          "value": -1.00125156445557
+          "value": -1.03701054890041
         },
         {
           "period": "si",
-          "value": 176.85
+          "value": 176.75
         },
         {
           "period": "y10",
-          "value": 75.0553272209927
+          "value": 74.8152359295054
         }
       ]
     },
@@ -1507,7 +1507,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -1572,35 +1572,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -12.5014778558086
+          "value": -12.5014826236508
         },
         {
           "period": "y1",
-          "value": -2.87154181321855
+          "value": -2.21886432320663
         },
         {
           "period": "y3",
-          "value": 29.0597098214285
+          "value": 28.6446707589286
         },
         {
           "period": "y5",
-          "value": 5.42450142450142
+          "value": 4.6026884464863
         },
         {
           "period": "ytd",
-          "value": -3.51732589367195
+          "value": -3.82760149140876
         },
         {
           "period": "si",
-          "value": 270.04
+          "value": 268.85
         },
         {
           "period": "y10",
-          "value": 61.4555608883459
+          "value": 60.7679902366735
         }
       ]
     },
@@ -1644,7 +1644,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -1709,35 +1709,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -8.97459066758233
+          "value": -8.75661183972175
         },
         {
           "period": "y1",
-          "value": -0.690090303245394
+          "value": 0.0834525512636963
         },
         {
           "period": "y3",
-          "value": 26.858754785412
+          "value": 26.8637920612533
         },
         {
           "period": "y5",
-          "value": 5.06028117308415
+          "value": 4.82394073087489
         },
         {
           "period": "ytd",
-          "value": -1.3629954566818
+          "value": -1.35907880307065
         },
         {
           "period": "si",
-          "value": 151.84
+          "value": 151.85
         },
         {
           "period": "y10",
-          "value": 54.4367449561538
+          "value": 54.3387670057605
         }
       ]
     },
@@ -1781,7 +1781,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -1846,35 +1846,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -9.02462991726631
+          "value": -8.13018466134826
         },
         {
           "period": "y1",
-          "value": -0.302219751971367
+          "value": 0.939377007962006
         },
         {
           "period": "y3",
-          "value": 33.0675074183976
+          "value": 34.0179896142433
         },
         {
           "period": "y5",
-          "value": 19.8780334990184
+          "value": 21.5977451516554
         },
         {
           "period": "ytd",
-          "value": -0.91147631542603
+          "value": -0.203701146250501
         },
         {
           "period": "si",
-          "value": 187.0
+          "value": 189.05
         },
         {
           "period": "y10",
-          "value": 120.193340494092
+          "value": 121.715118508859
         }
       ]
     },
@@ -1918,7 +1918,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -1983,35 +1983,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -9.02294771705701
+          "value": -8.6933839222196
         },
         {
           "period": "y1",
-          "value": 0.759838599800888
+          "value": 1.57758666174219
         },
         {
           "period": "y3",
-          "value": 31.1417269131087
+          "value": 31.3054153594325
         },
         {
           "period": "y5",
-          "value": 9.98112452096322
+          "value": 9.84195812175499
         },
         {
           "period": "ytd",
-          "value": -0.140223318618526
+          "value": -0.0155803687354017
         },
         {
           "period": "si",
-          "value": 92.28
+          "value": 92.52
         },
         {
           "period": "y10",
-          "value": 71.2504453152832
+          "value": 71.3116212849261
         }
       ]
     },
@@ -2055,7 +2055,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -2120,35 +2120,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -3.64840710755966
+          "value": -5.17385839966486
         },
         {
           "period": "y1",
-          "value": 2.67787114845937
+          "value": 2.06290158944875
         },
         {
           "period": "y3",
-          "value": 14.4927536231884
+          "value": 13.1184407796102
         },
         {
           "period": "y5",
-          "value": -0.0981140303063288
+          "value": -2.20349967595592
         },
         {
           "period": "ytd",
-          "value": 1.60208437274794
+          "value": 0.382504573424236
         },
         {
           "period": "si",
-          "value": 83.28
+          "value": 81.08
         },
         {
           "period": "y10",
-          "value": 94.1731115584278
+          "value": 90.8314890926335
         }
       ]
     },
@@ -2192,7 +2192,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -2257,35 +2257,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -25.1900002443733
+          "value": -24.9372303342028
         },
         {
           "period": "y1",
-          "value": -2.36333482171334
+          "value": 0.120301729743777
         },
         {
           "period": "y3",
-          "value": 52.7671041469135
+          "value": 53.6653525625031
         },
         {
           "period": "y5",
-          "value": -0.758582682270559
+          "value": -0.587570621468936
         },
         {
           "period": "ytd",
-          "value": -3.83854248468666
+          "value": -3.27312706141041
         },
         {
           "period": "si",
-          "value": 206.13
+          "value": 207.93
         },
         {
           "period": "y10",
-          "value": 53.9811880690106
+          "value": 55.1440951229343
         }
       ]
     },
@@ -2329,7 +2329,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -2394,31 +2394,31 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -1.84487045800914
+          "value": -1.85289163391352
         },
         {
           "period": "y1",
-          "value": 0.575326703377987
+          "value": 0.608452557145212
         },
         {
           "period": "y3",
-          "value": 10.1241900647948
+          "value": 10.1151907847372
         },
         {
           "period": "y5",
-          "value": -0.382611527189847
+          "value": -0.374531835205982
         },
         {
           "period": "ytd",
-          "value": 0.311500942700227
+          "value": 0.303303549471279
         },
         {
           "period": "si",
-          "value": 22.37
+          "value": 22.36
         },
         {
           "period": "y10",
@@ -2466,7 +2466,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -2531,35 +2531,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -11.7118980638756
+          "value": -11.2906575831845
         },
         {
           "period": "y1",
-          "value": -0.00468559647642808
+          "value": 1.10790208796931
         },
         {
           "period": "y3",
-          "value": 40.9298025490325
+          "value": 41.0222545070329
         },
         {
           "period": "y5",
-          "value": 16.0656985913961
+          "value": 15.8394358557093
         },
         {
           "period": "ytd",
-          "value": -0.891654669576936
+          "value": -0.826638183253614
         },
         {
           "period": "si",
-          "value": 113.41
+          "value": 113.55
         },
         {
           "period": "y10",
-          "value": 88.9420097388225
+          "value": 88.88200955245
         }
       ]
     },
@@ -2603,7 +2603,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -2668,35 +2668,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -11.9119692383212
+          "value": -11.4913722267872
         },
         {
           "period": "y1",
-          "value": -0.259379342288091
+          "value": 0.847298942046626
         },
         {
           "period": "y3",
-          "value": 40.7634984965355
+          "value": 40.8223297163028
         },
         {
           "period": "y5",
-          "value": 16.1175519007819
+          "value": 15.8724182444062
         },
         {
           "period": "ytd",
-          "value": -1.12039673064559
+          "value": -1.07907062172835
         },
         {
           "period": "si",
-          "value": 115.34
+          "value": 115.43
         },
         {
           "period": "y10",
-          "value": 89.9947061937533
+          "value": 89.9065585331453
         }
       ]
     },
@@ -2740,7 +2740,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -2805,35 +2805,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -3.09119890697939
+          "value": -2.95945714774475
         },
         {
           "period": "y1",
-          "value": -1.61253034331291
+          "value": -1.3677987712994
         },
         {
           "period": "y3",
-          "value": 14.9115701363575
+          "value": 14.8778182800054
         },
         {
           "period": "y5",
-          "value": 0.454384515519868
+          "value": 0.247408105560809
         },
         {
           "period": "ytd",
-          "value": -1.92994584629566
+          "value": -1.95875100818065
         },
         {
           "period": "si",
-          "value": 70.23
+          "value": 70.18
         },
         {
           "period": "y10",
-          "value": 22.3444013224091
+          "value": 22.4845256945444
         }
       ]
     },
@@ -2877,7 +2877,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -2942,35 +2942,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -2.15984105620715
+          "value": -2.54883125200128
         },
         {
           "period": "y1",
-          "value": -1.99024139702108
+          "value": -2.39881983195432
         },
         {
           "period": "y3",
-          "value": 0.945579580771017
+          "value": 0.621569794352972
         },
         {
           "period": "y5",
-          "value": -12.1532972724134
+          "value": -12.6263206247129
         },
         {
           "period": "ytd",
-          "value": -2.1284780100013
+          "value": -2.44262084882678
         },
         {
           "period": "si",
-          "value": 52.66
+          "value": 52.17
         },
         {
           "period": "y10",
-          "value": -4.21633831095495
+          "value": -4.60757271815446
         }
       ]
     },
@@ -3014,7 +3014,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -3079,35 +3079,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -8.3874417538767
+          "value": -8.35854041428955
         },
         {
           "period": "y1",
-          "value": -2.42453828004232
+          "value": -2.0663693277139
         },
         {
           "period": "y3",
-          "value": 15.3727753727754
+          "value": 15.1226551226551
         },
         {
           "period": "y5",
-          "value": -4.22456476601183
+          "value": -4.74788076571018
         },
         {
           "period": "ytd",
-          "value": -2.91427183680077
+          "value": -3.12474702501416
         },
         {
           "period": "si",
-          "value": 139.86
+          "value": 139.34
         },
         {
           "period": "y10",
-          "value": 29.6190218859768
+          "value": 29.2053552148564
         }
       ]
     },
@@ -3151,7 +3151,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -3216,35 +3216,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -1.49683362118596
+          "value": -1.96223316912971
         },
         {
           "period": "y1",
-          "value": -0.704692422483832
+          "value": -1.09334879483143
         },
         {
           "period": "y3",
-          "value": 8.21286591976871
+          "value": 7.88760390314422
         },
         {
           "period": "y5",
-          "value": -0.704692422483832
+          "value": -1.19973523084561
         },
         {
           "period": "ytd",
-          "value": -0.967421862080353
+          "value": -1.26509012733584
         },
         {
           "period": "si",
-          "value": 19.77
+          "value": 19.41
         },
         {
           "period": "y10",
-          "value": 17.7100737100737
+          "value": 17.5295275590551
         }
       ]
     },
@@ -3288,7 +3288,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -3353,35 +3353,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": 1.1033178343447
+          "value": 1.11111111111111
         },
         {
           "period": "y1",
-          "value": 2.08482533619798
+          "value": 2.10886519178735
         },
         {
           "period": "y3",
-          "value": 8.60988824923807
+          "value": 8.62682018286487
         },
         {
           "period": "y5",
-          "value": 13.0906205923837
+          "value": 13.1082510578279
         },
         {
           "period": "ytd",
-          "value": 1.94691671964402
+          "value": 1.96280991735538
         },
         {
           "period": "si",
-          "value": 28.29
+          "value": 28.31
         },
         {
           "period": "y10",
-          "value": 17.0742836283994
+          "value": 17.0925351341486
         }
       ]
     },
@@ -3425,7 +3425,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -3490,35 +3490,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -19.0711928335691
+          "value": -18.5918067310367
         },
         {
           "period": "y1",
-          "value": -16.0669899352105
+          "value": -15.1073174774177
         },
         {
           "period": "y3",
-          "value": 27.1089170009256
+          "value": 26.4301141622956
         },
         {
           "period": "y5",
-          "value": -17.4825735117378
+          "value": -18.3028949677008
         },
         {
           "period": "ytd",
-          "value": -16.19675332601
+          "value": -16.6442898409211
         },
         {
           "period": "si",
-          "value": 105.98
+          "value": 104.88
         },
         {
           "period": "y10",
-          "value": 15.6996011908105
+          "value": 15.1917238277297
         }
       ]
     },
@@ -3562,7 +3562,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -3627,35 +3627,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -18.5073647226888
+          "value": -18.6394295625361
         },
         {
           "period": "y1",
-          "value": 10.3922594142259
+          "value": 11.9959677419355
         },
         {
           "period": "y3",
-          "value": 53.12681369704
+          "value": 53.1413232733604
         },
         {
           "period": "y5",
-          "value": 31.8734185123863
+          "value": 31.2503886090904
         },
         {
           "period": "ytd",
-          "value": 7.71625414646593
+          "value": 7.72646083184487
         },
         {
           "period": "si",
-          "value": 322.14
+          "value": 322.18
         },
         {
           "period": "y10",
-          "value": 118.01373754067
+          "value": 118.429221854305
         }
       ]
     },
@@ -3699,7 +3699,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -3764,35 +3764,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -0.783972125435539
+          "value": -0.690814040328613
         },
         {
           "period": "y1",
-          "value": -0.474347771813755
+          "value": -0.387040389537407
         },
         {
           "period": "y3",
-          "value": 9.4215329719344
+          "value": 9.49701502779112
         },
         {
           "period": "y5",
-          "value": 3.58581265428088
+          "value": 3.56308411214954
         },
         {
           "period": "ytd",
-          "value": -0.974973607402363
+          "value": -0.906663354654424
         },
         {
           "period": "si",
-          "value": 59.46
+          "value": 59.57
         },
         {
           "period": "y10",
-          "value": 18.074787115883
+          "value": 18.5072409951727
         }
       ]
     },
@@ -3836,7 +3836,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -3901,35 +3901,35 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -6.48652029774192
+          "value": -6.24412851506232
         },
         {
           "period": "y1",
-          "value": 0.693742843672118
+          "value": 1.24442039767347
         },
         {
           "period": "y3",
-          "value": 21.6337157269547
+          "value": 21.7964364168904
         },
         {
           "period": "y5",
-          "value": 3.93492769744159
+          "value": 3.81414701803051
         },
         {
           "period": "ytd",
-          "value": -0.146940956452046
+          "value": -0.0133582687683709
         },
         {
           "period": "si",
-          "value": 49.5
+          "value": 49.7
         },
         {
           "period": "y10",
-          "value": 43.8745067847176
+          "value": 43.9976914197768
         }
       ]
     },
@@ -3973,7 +3973,7 @@
       }
     ],
     "calendarYearReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "2025",
@@ -4038,31 +4038,31 @@
       "8"
     ],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-12-16",
       "periods": [
         {
           "period": "m6",
-          "value": -5.55759066408499
+          "value": -5.21985220900372
         },
         {
           "period": "y1",
-          "value": 1.83962530331245
+          "value": 2.34282157206724
         },
         {
           "period": "y3",
-          "value": 27.7754177286887
+          "value": 28.0444633248371
         },
         {
           "period": "y5",
-          "value": 21.8980074299223
+          "value": 22.2042029866883
         },
         {
           "period": "ytd",
-          "value": 1.3534763562844
+          "value": 1.56688756598899
         },
         {
           "period": "si",
-          "value": 80.47
+          "value": 80.85
         },
         {
           "period": "y10",
