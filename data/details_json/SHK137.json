@@ -14,7 +14,7 @@
   },
   "details": {
     "calendarYearReturns": {
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-12-17",
       "periods": [
         {
           "period": "2025",
@@ -206,35 +206,35 @@
     ],
     "fundSize": [],
     "cumulativeReturns": {
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-12-17",
       "periods": [
         {
           "period": "m6",
-          "value": 13.4063828513263
+          "value": 14.5168566358907
         },
         {
           "period": "y1",
-          "value": 12.3035873109991
+          "value": 13.3105192679661
         },
         {
           "period": "y3",
-          "value": 33.0383170020722
+          "value": 33.733712640045
         },
         {
           "period": "y5",
-          "value": 28.4154857956472
+          "value": 30.3416170329294
         },
         {
           "period": "ytd",
-          "value": 11.5725604547731
+          "value": 12.1557538805926
         },
         {
           "period": "si",
-          "value": 278.8
+          "value": 280.78
         },
         {
           "period": "y10",
-          "value": 112.617871576111
+          "value": 113.729232150876
         }
       ]
     }
